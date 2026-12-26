@@ -1,6 +1,6 @@
-# Ignore all PDF files (as requested: do not push PDFs)
-*.pdf
-*.PDF
+# Environment variables & secrets
+.env
+.env.*
 
 # OS metadata
 .DS_Store
