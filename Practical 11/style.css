@@ -1,0 +1,66 @@
+:root {
+  --bg: #fff;
+  --fg: #000;
+}
+
+[data-theme="dark"] {
+  --bg: #000;
+  --fg: #fff;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 0 12px;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card {
+  border: 1px solid var(--fg);
+  padding: 12px;
+  margin: 12px 0;
+}
+
+input,
+button {
+  padding: 6px 10px;
+  border: 1px solid var(--fg);
+  background: var(--bg);
+  color: var(--fg);
+  cursor: pointer;
+}
+
+button.active {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+.filters {
+  margin-top: 8px;
+  display: flex;
+  gap: 6px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+}
+
+li.done span {
+  text-decoration: line-through;
+}

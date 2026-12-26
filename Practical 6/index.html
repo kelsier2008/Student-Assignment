@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM Manipulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1 id="mainHeading">Student List</h1>
+
+    <section class="card">
+      <label for="studentName">Enter student name</label>
+      <div class="form-row">
+        <input type="text" id="studentName" placeholder="Enter a name">
+        <button id="addButton">Add Student</button>
+      </div>
+      <p id="message" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <h2>Students</h2>
+      <ul id="studentList">
+        <li>Neev <button class="deleteButton">Delete</button></li>
+        <li>Rahul <button class="deleteButton">Delete</button></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <button id="changeHeadingButton">Change Heading</button>
+      <button id="toggleButton">Toggle Highlight</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

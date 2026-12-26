@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>My Tasks</h1>
+    <form id="form">
+      <input id="input" type="text" placeholder="What needs doing?" required>
+      <button type="submit">Add</button>
+    </form>
+    <div id="filters">
+      <button class="active" data-f="all">All</button>
+      <button data-f="active">Active</button>
+      <button data-f="done">Done</button>
+    </div>
+    <ul id="list"></ul>
+    <div class="footer-row">
+      <p id="count">0 tasks left</p>
+      <button id="clear">Clear completed</button>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 12px;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #000;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+#add {
+  padding: 8px 14px;
+  border: 1px solid #000;
+  background: #fff;
+  cursor: pointer;
+}
+
+#board {
+  position: relative;
+  height: 85vh;
+  margin-top: 10px;
+}
+
+.note {
+  position: absolute;
+  width: 180px;
+  min-height: 120px;
+  padding: 24px 10px 10px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+  cursor: move;
+}
+
+.del {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  cursor: pointer;
+}
+
+.text {
+  min-height: 80px;
+  cursor: text;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 11 - localStorage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Practical 11: localStorage</h1>
+    <button id="theme-btn">Toggle Theme</button>
+  </header>
+
+  <section class="card">
+    <h2>My Tasks</h2>
+    <form id="todo-form">
+      <input id="todo-in" placeholder="What needs doing?" required>
+      <button>Add</button>
+    </form>
+    <div class="filters">
+      <button data-f="all" class="active">All</button>
+      <button data-f="active">Active</button>
+      <button data-f="done">Done</button>
+    </div>
+    <ul id="todo-list"></ul>
+    <span id="left">0 tasks left</span>
+    <button id="clear-done">Clear completed</button>
+  </section>
+
+  <section class="card">
+    <h2>Quiz Leaderboard</h2>
+    <form id="score-form">
+      <input id="p-name" placeholder="Player name" required>
+      <input id="p-score" type="number" placeholder="Score" min="0" required>
+      <button>Save</button>
+    </form>
+    <ol id="board"></ol>
+    <button id="reset-board">Reset leaderboard</button>
+  </section>
+
+  <section class="card">
+    <h2>Weather Cache</h2>
+    <form id="wx-form">
+      <input id="city-in" placeholder="Enter city (e.g. Jaipur)" required>
+      <button>Get Weather</button>
+    </form>
+    <p id="wx-out"></p>
+    <p id="saved-req">Requests saved: 0</p>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

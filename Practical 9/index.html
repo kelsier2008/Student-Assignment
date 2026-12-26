@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <section id="start">
+      <h1>Quiz App</h1>
+      <p>8 multiple-choice questions &middot; 15 seconds each &middot; Keyboard shortcuts 1–4 supported.</p>
+      <button id="start-btn">Start</button>
+    </section>
+
+    <section id="quiz" class="hidden">
+      <div class="top">
+        <span id="progress"></span>
+        <span id="time"></span>
+      </div>
+      <div class="track"><div id="bar"></div></div>
+      <h2 id="question"></h2>
+      <div id="options"></div>
+      <p id="score">Score: 0</p>
+    </section>
+
+    <section id="result" class="hidden">
+      <h2>Result</h2>
+      <p id="final"></p>
+      <form id="save">
+        <input id="name" type="text" placeholder="Name" required>
+        <button type="button" id="toggle">Icons</button>
+        <button type="submit">Save</button>
+      </form>
+      <div id="picker" class="hidden">
+        <div id="tabs"></div>
+        <input id="search" type="text" placeholder="Search">
+        <div id="icons"></div>
+      </div>
+      <ol id="board"></ol>
+      <button id="again">Play again</button>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
